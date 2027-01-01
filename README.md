@@ -38,3 +38,8 @@ Beginnen Sie mit dem Bewilligungszeitraum. Vergleichen Sie dann die angesetzten 
 - [SGB XII: Sozialhilfe](https://www.gesetze-im-internet.de/sgb_12/)
 
 > Die Inhalte dienen der Orientierung und ersetzen keine individuelle Beratung oder behördliche Entscheidung. Bitte veröffentlichen Sie hier keine Bescheide, Kundennummern oder anderen persönlichen Angaben.
+
+## Latest guides
+
+Browse the latest daily guides on Grundsicherung, Sozialhilfe and Bürgergeld in Deutschland in the [posts folder](posts/). Full guides: https://grundsicherungratgeber.com
+
